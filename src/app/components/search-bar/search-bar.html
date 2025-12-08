@@ -1,0 +1,23 @@
+<div class="search-container">
+  <h1 class="logo">SEARCH</h1>
+  <!--<img src="assets/google-logo.png" alt="Google" class="logo">-->
+
+  <form (ngSubmit)="onSearchSubmit()" class="search-form">
+    <div class="search-input-wrapper">
+      <span class="search-icon">🔍</span>
+      <input 
+        type="text" 
+        placeholder="Search..." 
+        [(ngModel)]="searchTerm" 
+        name="searchTerm" 
+        class="search-input"
+      >
+      <!--<span class="mic-icon">🎤</span>-->
+    </div>
+
+    <div class="search-buttons" style="display: none;">
+      <button type="submit" class="search-button">Custom Search</button>
+      <button type="button" class="search-button secondary">I am lucky</button>
+    </div>
+  </form>
+</div>

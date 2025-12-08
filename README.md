@@ -1,4 +1,4 @@
-# Google Clone App
+# Google Search Clone App
 ## By Gemini
 
 ### Intro
@@ -13,6 +13,11 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Screenshots
 
+### Search
+<img width="1140" height="517" alt="image" src="https://github.com/user-attachments/assets/a25ff7a2-ce57-4e5f-afcd-54dd1d1aa7f4" />
+
+### Results
+<img width="1908" height="620" alt="image" src="https://github.com/user-attachments/assets/5ba9c001-83ca-40ae-b2c6-0fca4a2815a7" />
 
 
 ## Development server
